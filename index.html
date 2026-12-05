@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wanderlust - Travel Agency</title>
+    <link rel="stylesheet" href="indexstyle.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+        integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fa-solid fa-plane-departure"></i>
+                <span>Wanderlust</span>
+            </div>
+
+            <input type="checkbox" id="menuToggle" class="menu-toggle">
+            <div class="nav-links" id="navLinks">
+                <a href="#destinations">Destinations</a>
+                <a href="packages.html">Packages</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <!-- <button class="search-btn">
+                    <i class="fas fa-search"></i>
+                </button> -->
+                <a href="#signInModal" class="sign-in-btn">
+                    <i class="fas fa-user"></i>
+                    <span>Sign In</span>
+                </a>
+            </div>
+
+            <label for="menuToggle" class="menu-btn" aria-label="Toggle menu">
+                <i class="fas fa-bars"></i>
+            </label>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Discover Your Next Adventure</h1>
+            <p>Explore the world's most beautiful destinations</p>
+            <div class="search-container">
+                <input type="text" placeholder="Where do you want to go?">
+                <button>
+                    <i class="fas fa-search"></i>
+                    Search
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section id="destinations" class="destinations">
+        <div class="container">
+            <div class="section-header">
+                <h2>Popular Destinations</h2>
+                <p>Explore our most sought-after vacation spots</p>
+            </div>
+
+            <div class="destinations-grid">
+                <div class="destination-card">
+                    <img src="Greece.avif" alt="Santorini">
+                    <div class="destination-content">
+                        <h3>Santorini, Greece</h3>
+                        <p>From $1,299</p>
+                        <a href="packages.html#santorini" class="explore-btn">Explore Now</a>
+                    </div>
+                </div>
+                <div class="destination-card">
+                    <img src="Indonesia.avif" alt="Indonesia">
+                    <div class="destination-content">
+                        <h3>Bali, Indonesia</h3>
+                        <p>From $899</p>
+                        <a href="packages.html#bali" class="explore-btn">Explore Now</a>
+                    </div>
+                </div>
+                <div class="destination-card">
+                    <img src="Maldives.avif" alt="Maldives">
+                    <div class="destination-content">
+                        <h3>Maldives</h3>
+                        <p>From $1,499</p>
+                        <a href="packages.html#maldives" class="explore-btn">Explore Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Safe Travel</h3>
+                    <p>Your safety is our top priority with 24/7 support and trusted partners</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Flexible Booking</h3>
+                    <p>Change your plans? No problem. We offer free cancellation up to 24h before</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Handpicked Hotels</h3>
+                    <p>We personally verify all accommodations to ensure the best quality</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-map"></i>
+                    </div>
+                    <h3>Expert Guidance</h3>
+                    <p>Our travel experts craft the perfect itinerary for your dream vacation</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="newsletter">
+        <div class="container">
+            <h2>Get Travel Updates</h2>
+            <p>Subscribe to our newsletter for exclusive deals and travel tips</p>
+            <div class="newsletter-form">
+                <input type="email" placeholder="Enter your email">
+                <button>
+                    <i class="fas fa-paper-plane"></i>
+                    Subscribe
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <i class="fas fa-plane"></i>
+                        <span>Wanderlust</span>
+                    </div>
+                    <p>Making your travel dreams come true, one destination at a time.</p>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="#destinations">Destinations</a></li>
+                        <li><a href="packages.html">Packages</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Support</h3>
+                    <ul>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Customer Support</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-social">
+                    <h3>Connect With Us</h3>
+                    <div class="social-icons">
+                        <a target="_blank" href="https://www.facebook.com/"><i class="fab fa-facebook"></i></a>
+                        <a target="_blank" href="https://www.twitter.com/"><i class="fab fa-twitter"></i></a>
+                        <a target="_blank" href="https://www.instagram.com/"><i class="fab fa-instagram"></i></a>
+                        <a target="_blank" href="https://www.youtube.com/"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Wanderlust. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sign-In Modal -->
+<div class="modal" id="signInModal">
+    <a href="#_" class="modal-overlay" aria-label="Close"></a>
+    <div class="modal-content">
+        <a href="#_" class="close-btn" aria-label="Close">&times;</a>
+        <h2>Sign In</h2>
+        <form>
+            <div class="form-group">
+                <label for="signInEmail">Email</label>
+                <input type="email" id="signInEmail" placeholder="Enter your email" required>
+            </div>
+            <div class="form-group">
+                <label for="signInPassword">Password</label>
+                <input type="password" id="signInPassword" placeholder="Enter your password" required>
+            </div>
+            <div class="form-group checkbox-group">
+                <input type="checkbox" id="rememberMe">
+                <label for="rememberMe">Remember Me</label>
+            </div>
+            <button type="submit" class="submit-btn">Sign In</button>
+        </form>
+        <div class="form-footer">
+            <p class="p">Don't have an account? <a href="#signUpModal" class="sign-up-btn">Sign Up</a></p>
+        </div>
+    </div>
+</div>
+
+<!-- Sign-Up Modal -->
+<div class="modal" id="signUpModal">
+    <a href="#_" class="modal-overlay" aria-label="Close"></a>
+    <div class="modal-content">
+        <a href="#_" class="close-btn" aria-label="Close">&times;</a>
+        <h2>Sign Up</h2>
+        <form>
+            <div class="form-group">
+                <label for="fullName">Full Name</label>
+                <input type="text" id="fullName" placeholder="Enter your full name" required>
+            </div>
+            <div class="form-group">
+                <label for="signUpEmail">Email</label>
+                <input type="email" id="signUpEmail" placeholder="Enter your email" required>
+            </div>
+            <div class="form-group">
+                <label for="signUpPassword">Password</label>
+                <input type="password" id="signUpPassword" placeholder="Create a password" required>
+            </div>
+            <div class="form-group">
+                <label for="confirmPassword">Confirm Password</label>
+                <input type="password" id="confirmPassword" placeholder="Confirm your password" required>
+            </div>
+            <button type="submit" class="submit-btn">Sign Up</button>
+        </form>
+        <div class="form-footer">
+            <p>Already have an account? <a href="#signInModal" class="sign-in-btn">Sign In</a></p>
+        </div>
+    </div>
+</div>
+
+</body>
+
+</html>
