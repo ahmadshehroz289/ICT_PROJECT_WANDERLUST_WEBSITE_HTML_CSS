@@ -37,6 +37,4 @@ Wanderlust is a responsive, travel-themed website developed using **HTML** and *
 2. Anas Zubair
 3. Muneeb Sajjad
 
-## Project Screenshots
 
-Project screenshots are available in the `screenshots` folder.
